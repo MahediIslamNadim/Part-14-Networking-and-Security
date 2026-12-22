@@ -1,17 +1,8 @@
-# Part 14: শূন্য থেকে ইন্টারনেট ও নিরাপত্তা (Networking & Security From Zero)
+# Part 14: Networking & Cybersecurity (Zero to Mastery)
 
-> **একদম সহজ কথায়:** তুমি বাংলাদেশে বসে একটা মেসেজ পাঠালে ১ সেকেন্ডেরও কম সময়ে সেটা আমেরিকায় কীভাবে পৌঁছায়? ডাকঘরের চিঠির মতোই ইন্টারনেট কীভাবে কাজ করে (`Wi-Fi`, `IP Address`, `TCP/IP`) এবং হ্যাকার বা প্রতারকদের হাত থেকে কীভাবে নিরাপদ থাকতে হয়—সবকিছু এখানে একদম সহজ ভাষায় শেখানো হবে।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় ইন্টারনেট, `Wi-Fi`, `Encryption` এবং অনলাইন নিরাপত্তা শেখার ওপেন-সোর্স কারিকুলাম।
 
-## প্রকাশিত অধ্যায়সমূহ
-1. [Lesson 01: ইন্টারনেট ও Wi-Fi কীভাবে কাজ করে? — ডাকঘরের চিঠির সহজ গল্প](./01-how-internet-works/lesson-01-how-internet-and-wifi-work.md) | [Audio / Read-Aloud Script](./01-how-internet-works/lesson-01-audio-script.txt)
+## লেসন তালিকা (Lessons)
 
-## এখানে ধাপে ধাপে যা শিখবে
-* `01-how-internet-works/` — সমুদ্রের নিচের তার, রাউটার, `Wi-Fi` ও `IP Address`-এর সহজ গল্প
-* `02-tcp-ip-and-web/` — চিঠির খামের মতো ডেটা প্যাকেট (`TCP/IP`) ও ওয়েবসাইট কীভাবে খোলে
-* `03-cybersecurity-basics/` — পাসওয়ার্ড, এনক্রিপশন (গোপন তালা) ও অনলাইন ফাঁদ চেনা
-* `04-ethical-defense/` — নিরাপদ ওয়েব ও নেটওয়ার্ক বানানোর বাস্তব কৌশল
-
-## নেভিগেশন
-| পূর্ববর্তী | মূল সূচিপত্র | পরবর্তী |
-| :--- | :--- | :--- |
-| [Part-13-Operating-Systems](https://github.com/MahediIslamNadim/Part-13-Operating-Systems) | [Master Index](https://github.com/MahediIslamNadim/Part-00-Master-Index) | [Part-15-AI-Math-and-Deep-Learning](https://github.com/MahediIslamNadim/Part-15-AI-Math-and-Deep-Learning) |
+- **Lesson 01:** [ইন্টারনেট ও Wi-Fi কীভাবে কাজ করে? — ডাকঘরের সহজ গল্প](01-how-internet-works/lesson-01-how-internet-and-wifi-work.md) | [অডিও স্ক্রিপ্ট](01-how-internet-works/lesson-01-audio-script.txt)
+- **Lesson 02:** [পাসওয়ার্ড, Encryption ও অনলাইন প্রতারণা (Scam) থেকে বাঁচার উপায়](03-cybersecurity-basics/lesson-02-passwords-encryption-and-scam-defense.md) | [অডিও স্ক্রিপ্ট](03-cybersecurity-basics/lesson-02-audio-script.txt)
