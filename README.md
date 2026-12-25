@@ -1,6 +1,6 @@
 # Part 14: Networking & Security (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় ইন্টারনেট, `Wi-Fi`, `IP Address`, `DNS`, `HTTPS`, `Encryption` এবং `Router, NAT, Ports & ESP Web Server` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় ইন্টারনেট, `Wi-Fi`, `IP Address`, `DNS`, `HTTPS`, `Encryption`, `Router/NAT`, এবং `MQTT, API, Firewall & VPN` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -8,3 +8,4 @@
 - **Lesson 02:** [পাসওয়ার্ড, Encryption ও Scam প্রতিরক্ষা](03-cybersecurity-basics/lesson-02-passwords-encryption-and-scam-defense.md) | [অডিও স্ক্রিপ্ট](03-cybersecurity-basics/lesson-02-audio-script.txt)
 - **Lesson 03:** [IP Address, DNS ও HTTPS — ব্রাউজারে নাম লিখলেই ওয়েবসাইট খুলে যায় কীভাবে?](02-ip-dns-and-packets/lesson-03-ip-address-dns-and-how-websites-open.md) | [অডিও স্ক্রিপ্ট](02-ip-dns-and-packets/lesson-03-audio-script.txt)
 - **Lesson 04:** [Router, Local IP, Port ও ESP Web Server](04-local-networks-and-iot/lesson-04-router-nat-ports-and-esp-local-web-server.md) | [অডিও স্ক্রিপ্ট](04-local-networks-and-iot/lesson-04-audio-script.txt)
+- **Lesson 05:** [MQTT, API, Firewall ও VPN — দূর থেকে নিরাপদে ESP নিয়ন্ত্রণ](05-iot-protocols-and-firewalls/lesson-05-mqtt-apis-firewalls-and-vpn-basics.md) | [অডিও স্ক্রিপ্ট](05-iot-protocols-and-firewalls/lesson-05-audio-script.txt)
