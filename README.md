@@ -1,6 +1,6 @@
 # Part 14: Networking & Security (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় ইন্টারনেট, `Wi-Fi`, `IP Address`, `DNS`, `HTTPS`, `Encryption`, `Router/NAT`, `MQTT & VPN`, `Ethical Hacking & Zero Trust`, এবং `TLS Handshake & Public-Key Cryptography` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় ইন্টারনেট, `Wi-Fi`, `IP Address`, `DNS`, `HTTPS`, `Encryption`, `Router/NAT`, `MQTT & VPN`, `Ethical Hacking & Zero Trust`, `TLS Handshake & Public-Key Cryptography`, এবং `Wireshark, SIEM & Incident Response` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -11,3 +11,4 @@
 - **Lesson 05:** [MQTT, API, Firewall ও VPN — দূর থেকে নিরাপদে ESP নিয়ন্ত্রণ](05-iot-protocols-and-firewalls/lesson-05-mqtt-apis-firewalls-and-vpn-basics.md) | [অডিও স্ক্রিপ্ট](05-iot-protocols-and-firewalls/lesson-05-audio-script.txt)
 - **Lesson 06:** [Ethical Hacking, OWASP, Phishing ও Zero Trust](06-cyber-defense-and-auditing/lesson-06-ethical-hacking-owasp-phishing-and-zero-trust.md) | [অডিও স্ক্রিপ্ট](06-cyber-defense-and-auditing/lesson-06-audio-script.txt)
 - **Lesson 07:** [TLS Handshake, Public-Key Cryptography ও Digital Signatures](07-cryptography-and-tls/lesson-07-tls-handshake-public-key-cryptography-and-digital-signatures.md) | [অডিও স্ক্রিপ্ট](07-cryptography-and-tls/lesson-07-audio-script.txt)
+- **Lesson 08:** [Wireshark, SIEM ও Incident Response — সাইবার আক্রমণ হাতেনাতে ধরা ও থামানোর কৌশল](08-soc-siem-and-incident-response/lesson-08-wireshark-network-traffic-siem-and-incident-response.md) | [অডিও স্ক্রিপ্ট](08-soc-siem-and-incident-response/lesson-08-audio-script.txt)
