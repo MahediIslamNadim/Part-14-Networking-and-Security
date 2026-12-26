@@ -1,6 +1,6 @@
 # Part 14: Networking & Security (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় ইন্টারনেট, `Wi-Fi`, `IP Address`, `DNS`, `HTTPS`, `Encryption`, `Router/NAT`, এবং `MQTT, API, Firewall & VPN` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় ইন্টারনেট, `Wi-Fi`, `IP Address`, `DNS`, `HTTPS`, `Encryption`, `Router/NAT`, `MQTT & VPN`, এবং `Ethical Hacking & Zero Trust` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -9,3 +9,4 @@
 - **Lesson 03:** [IP Address, DNS ও HTTPS — ব্রাউজারে নাম লিখলেই ওয়েবসাইট খুলে যায় কীভাবে?](02-ip-dns-and-packets/lesson-03-ip-address-dns-and-how-websites-open.md) | [অডিও স্ক্রিপ্ট](02-ip-dns-and-packets/lesson-03-audio-script.txt)
 - **Lesson 04:** [Router, Local IP, Port ও ESP Web Server](04-local-networks-and-iot/lesson-04-router-nat-ports-and-esp-local-web-server.md) | [অডিও স্ক্রিপ্ট](04-local-networks-and-iot/lesson-04-audio-script.txt)
 - **Lesson 05:** [MQTT, API, Firewall ও VPN — দূর থেকে নিরাপদে ESP নিয়ন্ত্রণ](05-iot-protocols-and-firewalls/lesson-05-mqtt-apis-firewalls-and-vpn-basics.md) | [অডিও স্ক্রিপ্ট](05-iot-protocols-and-firewalls/lesson-05-audio-script.txt)
+- **Lesson 06:** [Ethical Hacking, OWASP, Phishing ও Zero Trust](06-cyber-defense-and-auditing/lesson-06-ethical-hacking-owasp-phishing-and-zero-trust.md) | [অডিও স্ক্রিপ্ট](06-cyber-defense-and-auditing/lesson-06-audio-script.txt)
