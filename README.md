@@ -1,6 +1,6 @@
 # Part 14: Networking & Security (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় ইন্টারনেট, `Wi-Fi`, `IP Address`, `DNS`, `HTTPS`, `Encryption`, `Router/NAT`, `MQTT & VPN`, `Ethical Hacking & Zero Trust`, `TLS Handshake & Public-Key Cryptography`, `Wireshark, SIEM & Incident Response`, `SSH Hardening, Fail2Ban, DDoS Protection & API Security`, এবং `STRIDE Threat Modeling, Red vs Blue Team & IoT/ESP Security Architecture` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় ইন্টারনেট, `Wi-Fi`, `IP Address`, `DNS`, `HTTPS`, `Encryption`, `Router/NAT`, `MQTT & VPN`, `Ethical Hacking & Zero Trust`, `TLS Handshake & Public-Key Cryptography`, `Wireshark, SIEM & Incident Response`, `SSH Hardening, Fail2Ban, DDoS Protection & API Security`, `STRIDE Threat Modeling, Red vs Blue Team & IoT/ESP Security Architecture`, এবং `BGP Routing, DNSSEC, Post-Quantum Cryptography & Zero-Knowledge Proofs` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -14,3 +14,4 @@
 - **Lesson 08:** [Wireshark, SIEM ও Incident Response — সাইবার আক্রমণ হাতেনাতে ধরা ও থামানোর কৌশল](08-soc-siem-and-incident-response/lesson-08-wireshark-network-traffic-siem-and-incident-response.md) | [অডিও স্ক্রিপ্ট](08-soc-siem-and-incident-response/lesson-08-audio-script.txt)
 - **Lesson 09:** [SSH Hardening, Fail2Ban, DDoS Protection ও API Security](09-web-security-and-hardening/lesson-09-ssh-hardening-fail2ban-ddos-protection-and-api-security.md) | [অডিও স্ক্রিপ্ট](09-web-security-and-hardening/lesson-09-audio-script.txt)
 - **Lesson 10:** [STRIDE Threat Modeling, Red Team বনাম Blue Team ও IoT/ESP Security Architecture](10-threat-modeling-and-security-architecture/lesson-10-stride-threat-modeling-red-vs-blue-team-and-iot-security.md) | [অডিও স্ক্রিপ্ট](10-threat-modeling-and-security-architecture/lesson-10-audio-script.txt)
+- **Lesson 11:** [BGP Routing, DNSSEC, Post-Quantum Cryptography ও Zero-Knowledge Proofs — পুরো ইন্টারনেটের মেরুদণ্ড ও ভবিষ্যতের অটুট নিরাপত্তা](11-bgp-dnssec-post-quantum-and-zero-knowledge/lesson-11-bgp-routing-dnssec-post-quantum-crypto-and-zero-knowledge-proofs.md) | [অডিও স্ক্রিপ্ট](11-bgp-dnssec-post-quantum-and-zero-knowledge/lesson-11-audio-script.txt)
